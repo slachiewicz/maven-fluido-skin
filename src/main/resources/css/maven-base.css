@@ -101,7 +101,7 @@
     font-weight: bold;
     color: var(--bs-secondary-color);
   }
-  /* the short cells of a card share one line, read as "name  Type boolean  Since 2.2": the first without its
+  /* the short cells of a card share one line, read as "name  Type boolean  Since 3.0": the first without its
      label, the others with the label inline; the last cell (the description, as a rule) takes the full width */
   .table-wrap > table > * > tr > td[data-label]:not(:last-child) {
     display: inline-block;

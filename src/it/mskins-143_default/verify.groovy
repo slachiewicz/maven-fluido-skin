@@ -17,7 +17,7 @@
  * under the License.
  */
 
-// Google Analytics was removed in 2.2.0: a site.xml that still configures it builds, and no page loads anything from
+// Google Analytics was removed in 3.0.0: a site.xml that still configures it builds, and no page loads anything from
 // Google
 File index = new File(basedir, "target/site/index.html")
 assert index.exists()

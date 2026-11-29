@@ -1,5 +1,5 @@
 ---
-title: Migrating to Fluido 2.2.0
+title: Migrating to Fluido 3.0.0
 ---
 
 <!--
@@ -21,9 +21,9 @@ specific language governing permissions and limitations
 under the License.
 -->
 
-# Migrating to Fluido 2.2.0
+# Migrating to Fluido 3.0.0
 
-Fluido 2.2.0 keeps the site descriptor and the URLs and anchors of every page, but it replaces the framework the
+Fluido 3.0.0 keeps the site descriptor and the URLs and anchors of every page, but it replaces the framework the
 skin is built on: Bootstrap 2.3.2 and jQuery 1.11.2 become Bootstrap 5.3.8, and Google Code Prettify becomes
 highlight.js 11.12.0. A site that only uses the site descriptor and Markdown or other Doxia sources needs no change.
 A site with its own `site.css`, or with HTML in its pages that uses Bootstrap 2 classes, needs the updates below.
@@ -40,7 +40,7 @@ To keep the old look until your pages are updated, pin the version in the `skin`
 </skin>
 ```
 
-A site that names no version gets the newest release, and so 2.2.0, at its next build.
+A site that names no version gets the newest release, and so 3.0.0, at its next build.
 
 ## What changes on every page
 
@@ -60,12 +60,12 @@ A site that names no version gets the newest release, and so 2.2.0, at its next 
 - **Links** use a darker blue than Bootstrap's default so that they reach a 4.5:1 contrast on light grey boxes too.
 - **Third-party requests.** The skin loads nothing from outside your site unless you configure it (Matomo, the GitHub
   ribbon link).
-- **`poweredBy`.** 2.1.0 wrote a `<div id="poweredBy">` below the side menu on every page, even with nothing to show in it. 2.2.0 writes it only
+- **`poweredBy`.** 2.1.0 wrote a `<div id="poweredBy">` below the side menu on every page, even with nothing to show in it. 3.0.0 writes it only
   when the site descriptor has a `poweredBy` element.
 
 ## Site descriptor options
 
-| Option | 2.2.0 |
+| Option | 3.0.0 |
 |---|---|
 | `googleAnalytics`, `googleAnalytics/accountId`, `anonymizeIp`, `forceSSL` | Removed, ignored. Use `matomo` (see [Matomo](./index.html#Matomo_.28e.g._Apache_Analytics.29)), or put your own script in the `head` element of the site descriptor's `body`. |
 | `googleSearch`, `googleSearch/sitesearch` | Removed, ignored. The search box sent queries to Google. |
@@ -125,19 +125,19 @@ so that they follow the dark colour mode if you enable it.
 ## Files that are no longer in the skin
 
 In 2.1.0, jQuery, Bootstrap, Prettify and AnchorJS were not separate files: they were bundled into
-`apache-maven-fluido-2.1.0.min.js` and `apache-maven-fluido-2.1.0.min.css`. 2.2.0 ships its libraries as separate
+`apache-maven-fluido-2.1.0.min.js` and `apache-maven-fluido-2.1.0.min.css`. 3.0.0 ships its libraries as separate
 files.
 
-| 2.1.0 | 2.2.0 |
+| 2.1.0 | 3.0.0 |
 |---|---|
 | jQuery 1.11.2, in the bundle | none: the skin no longer uses jQuery; a page that needs it must ship its own copy |
 | Bootstrap 2.3.2, in the bundle | `js/bootstrap-5.3.8.bundle.min.js`, `css/bootstrap-5.3.8.min.css` |
-| Google Code Prettify, in the bundle | `js/highlight-11.12.0.min.js`; its colours are in `css/apache-maven-fluido-2.2.0.min.css` |
+| Google Code Prettify, in the bundle | `js/highlight-11.12.0.min.js`; its colours are in `css/apache-maven-fluido-3.0.0.min.css` |
 | AnchorJS 4.3.1, in the bundle | `js/anchor-4.3.1.min.js` |
 | `img/glyphicons-halflings*.png`, `fonts/glyphicons-halflings-regular.*` | none |
 | `images/profiles/pre-release.png`, `retired.png`, `sandbox.png` | the same names with `.svg` |
 | `images/accessories-text-editor.png`, `images/window-new.png` | `images/edit.svg` for the edit link; no external-link image |
 
-`css/apache-maven-fluido-2.2.0.min.css` and `js/apache-maven-fluido-2.2.0.min.js` keep the naming of earlier
+`css/apache-maven-fluido-3.0.0.min.css` and `js/apache-maven-fluido-3.0.0.min.js` keep the naming of earlier
 releases. A page that links to `apache-maven-fluido-2.1.0.min.css` or `.js` by name, such as a hand-written error
 page, has to be updated.

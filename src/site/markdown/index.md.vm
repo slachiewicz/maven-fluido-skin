@@ -29,7 +29,7 @@ under the License.
 
 The Apache Maven Fluido Skin is an Apache Maven site skin built on top of [Bootstrap ${project.properties.get('bootstrap.version')}](https://getbootstrap.com/docs/5.3/). Pages read and navigate without JavaScript: the side menu, also on phones, and wide tables work without it. Scripts add code highlighting, the button that hides the side menu on phones, the top bar's dropdown menus and, when enabled, the dark theme.
 
-Upgrading from 2.1.0 or earlier? Read [Migrating to Fluido 2.2.0](./migrate-2.2.html): Bootstrap 2 classes in your own pages and `site.css`, removed options and files, and how to stay on 2.1.0.
+Upgrading from 2.1.0 or earlier? Read [Migrating to Fluido 3.0.0](./migrate-3.0.html): Bootstrap 2 classes in your own pages and `site.css`, removed options and files, and how to stay on 2.1.0.
 
 A [sample page](./sample.html) is provided to see the skin in action, and two complete sites to show skin configurations: one for [sidebar layout (default)](./sidebar/) and the other for [topbar layout](./topbar/).
 
@@ -344,7 +344,7 @@ Additionally you can provide a CSS selector for the `add()` function and options
 
 ${esc.h}${esc.h}${esc.h} Expose last modified date instead of publish date
 
-Since version **2.2.0**, you can expose the last modified date of the Doxia source file (derived from SCM metadata, not from regular file system metadata) instead of the publish date.
+Since version **3.0.0**, you can expose the last modified date of the Doxia source file (derived from SCM metadata, not from regular file system metadata) instead of the publish date.
 This requires a dedicated dependency on the [`doxia-site-scm-context` artifact](/doxia/doxia-sitetools/doxia-site-scm-context/index.html) and is only supported by Maven Site Plugin version 3.22.0 (leveraging Doxia Sitetools 2.1.0) or later.
 
 *Note: This only works correctly if you are not using [shallow clones](https://git-scm.com/docs/git-clone#Documentation/git-clone.txt---depthltdepthgt) for your SCM repository, 
